@@ -7655,10 +7655,10 @@ expo-system-ui@~6.0.9:
     "@react-native/normalize-colors" "0.81.5"
     debug "^4.3.2"
 
-expo-video-thumbnails@~10.0.8:
-  version "10.0.8"
-  resolved "https://registry.yarnpkg.com/expo-video-thumbnails/-/expo-video-thumbnails-10.0.8.tgz#a6313cea8e58dd0d5041d389a4fe4fa182eab176"
-  integrity sha512-nPUtP7ERLf5DY5V2A6gquRP5rP3Uvq6+FVkDwG9R3KKhFeTYkWZ5Ce1iQ7Yt5qDNQqcUcgEqmRpGCbJmn9ckKA==
+expo-video-thumbnails@~55.0.14:
+  version "55.0.14"
+  resolved "https://registry.yarnpkg.com/expo-video-thumbnails/-/expo-video-thumbnails-55.0.14.tgz#707185d6e5203e2d19e2b0a47c1b9fd654918a4d"
+  integrity sha512-OeUXzElV/+iXXtzLFgjQKGKRlRh3qcqarEMKBMLQKO4LZ39H8EtJIs+DsEMs/UM9fPe5Xhi5dm2QkNblJQxLtg==
 
 expo-web-browser@~15.0.10:
   version "15.0.10"
